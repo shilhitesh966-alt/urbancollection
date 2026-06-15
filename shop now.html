@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UrbanWear - Shop Collection</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* HERO */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:70px;
+    margin:15px 0;
+}
+
+.hero-content span{
+    letter-spacing:3px;
+    font-size:18px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* COLLECTIONS */
+
+.collections{
+    padding:80px 8%;
+}
+
+.collections h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.collection-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.collection-card img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.collection-card:hover img{
+    transform:scale(1.1);
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay h3{
+    color:white;
+    font-size:35px;
+}
+
+/* SALE */
+
+.sale{
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.sale h2{
+    font-size:50px;
+}
+
+.sale p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* PRODUCTS */
+
+.products{
+    padding:80px 8%;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+    position:relative;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.tag{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:#ff4d4d;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.product-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:15px;
+    text-align:center;
+}
+
+.product-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#ff4d4d;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.cart-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.collections h2,
+.products h2{
+    font-size:30px;
+}
+
+.sale h2{
+    font-size:35px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-content">
+        <span>NEW SEASON 2026</span>
+        <h1>Fashion That Defines You</h1>
+        <p>Premium Clothing Collection For Men, Women & Kids</p>
+        <a href="#products" class="hero-btn">Shop Collection</a>
+    </div>
+</section>
+
+<!-- COLLECTIONS -->
+
+<section class="collections">
+
+    <h2>Trending Collections</h2>
+
+    <div class="collection-grid">
+
+        <a href="men.html" class="collection-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800">
+            <div class="overlay">
+                <h3>Men</h3>
+            </div>
+        </a>
+
+        <a href="women.html" class="collection-card">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800">
+            <div class="overlay">
+                <h3>Women</h3>
+            </div>
+        </a>
+
+        <a href="kids.html" class="collection-card">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800">
+            <div class="overlay">
+                <h3>Kids</h3>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FLASH SALE -->
+
+<section class="sale">
+    <h2>FLASH SALE</h2>
+    <p>Up To 70% OFF On Selected Products</p>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+
+    <div class="product-card">
+        <span class="tag">BEST SELLER</span>
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700">
+        <div class="product-info">
+            <h3>Premium T-Shirt</h3>
+            <div class="price">₹799</div>
+            <a href="cart.html" class="cart-btn">Add To Cart</a>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <span class="tag">TRENDING</span>
+        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=700">
+        <div class="product-info">
+            <h3>Casual Shirt</h3>
+            <div class="price">₹999</div>
+            <a href="cart.html" class="cart-btn">Add To Cart</a>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <span class="tag">HOT</span>
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=700">
+        <div class="product-info">
+            <h3>Blue Jeans</h3>
+            <div class="price">₹1499</div>
+            <a href="cart.html" class="cart-btn">Add To Cart</a>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <span class="tag">NEW</span>
+        <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=700">
+        <div class="product-info">
+            <h3>Winter Jacket</h3>
+            <div class="price">₹2499</div>
+            <a href="cart.html" class="cart-btn">Add To Cart</a>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 UrbanWear | Fashion Store</p>
+</footer>
+
+</body>
+</html>
